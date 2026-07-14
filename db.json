@@ -1,0 +1,1342 @@
+{
+  "user": [
+    {
+      "id": "4b4f",
+      "name": "admin",
+      "email": "admin@gmail.com",
+      "password": "8943382730",
+      "confirmpass": "8943382730",
+      "role": "admin",
+      "status": "active"
+    },
+    {
+      "id": "724a",
+      "name": "sulfikkar",
+      "email": "sulfifi883@gmail.com",
+      "password": "12345678",
+      "confirmpass": "12345678",
+      "status": "active",
+      "role": "user"
+    },
+    {
+      "id": "bec1",
+      "name": "sulfi",
+      "email": "sulfi@gmail.com",
+      "password": "12345678",
+      "confirmpass": "12345678",
+      "status": "active",
+      "role": "user"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "images/SheoMain.png",
+      "category": "men"
+    },
+    {
+      "id": "2",
+      "title": " women Sneakers",
+      "price": 1999,
+      "image": "images/FemaleProduct.png",
+      "category": "women"
+    },
+    {
+      "id": "3",
+      "title": "Tshirt",
+      "price": 1999,
+      "image": "images/TshirtPr.png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "4",
+      "title": "Luxury Perfume",
+      "price": 1999,
+      "image": "images/PerfumeP.png",
+      "category": "Perfume"
+    },
+    {
+      "id": "5",
+      "title": "Classic Wrist Watch",
+      "price": 1999,
+      "image": "images/Watchp.png",
+      "category": "Watch"
+    },
+    {
+      "id": "7",
+      "title": "Men Sports Sneakers",
+      "price": 1999,
+      "image": "images/SheoMain.png",
+      "category": "men"
+    },
+    {
+      "id": "8",
+      "title": "Wireless Gaming Headset",
+      "price": 1999,
+      "image": "images/Headsetw.png",
+      "category": "headset"
+    }
+  ],
+  "Specialproducts": [
+    {
+      "id": "69",
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "images/Tshirtsp2.jpg",
+      "category": "combo1"
+    },
+    {
+      "id": "70",
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "images/Tshirtsp3.jpg",
+      "category": "combo2"
+    },
+    {
+      "id": "71",
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "images/Tshirtsp4.jpeg",
+      "category": "combo3"
+    },
+    {
+      "id": "72",
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "images/tshirtsp9.jpeg",
+      "category": "combo4"
+    },
+    {
+      "id": "73",
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "images/Tshirtsp1.jpg",
+      "category": "combo5"
+    },
+    {
+      "id": "74",
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "images/Tshirtsp7.jpeg",
+      "category": "combo6"
+    },
+    {
+      "id": "75",
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "images/Tshirtsp8.jpeg",
+      "category": "combo7"
+    },
+    {
+      "id": "76",
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "images/Tshirtsp6.jpeg",
+      "category": "combo8"
+    },
+    {
+      "id": "77",
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "images/Tshirtsp5.jpeg",
+      "category": "combo9"
+    }
+  ],
+  "Sheocategory": [
+    {
+      "title": "Nike Ai Max Running Sneakers",
+      "price": "249",
+      "category": "men",
+      "image": "/images/Sheomain2.png",
+      "id": "1"
+    },
+    {
+      "title": "Adidas Street Runner Sneakers",
+      "price": 2299,
+      "category": "men",
+      "image": "/images/Sheomain1.png",
+      "id": "2"
+    },
+    {
+      "title": "Puma Urban Casual Sneakers",
+      "price": 2199,
+      "category": "men",
+      "image": "/images/Singlesheo7   (6).png",
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "title": "Reebok Flex Training Shoes",
+      "price": 1999,
+      "oldPrice": 2999,
+      "rating": 4.2,
+      "image": "/images/Singlesheo7   (5).png",
+      "category": "men"
+    },
+    {
+      "id": "5",
+      "title": "Nike Revolution Sport Shoes",
+      "price": 2599,
+      "oldPrice": 3999,
+      "rating": 4.6,
+      "image": "/images/Singlesheo7   (4).png",
+      "category": "men"
+    },
+    {
+      "id": "6",
+      "title": "Adidas Lite Racer Sneakers",
+      "price": 2099,
+      "oldPrice": 3199,
+      "rating": 4.1,
+      "image": "/images/Singlesheo7   (3).png",
+      "category": "men"
+    },
+    {
+      "title": "Puma RS-X Trend Sneakers",
+      "price": 2799,
+      "category": "men",
+      "image": "/images/Singlesheo7   (2).png",
+      "id": "7"
+    },
+    {
+      "id": "8",
+      "title": "Campus Pro Running Shoes",
+      "price": 1899,
+      "oldPrice": 2599,
+      "rating": 4,
+      "image": "/images/Singlesheo7   (1).png",
+      "category": "men"
+    },
+    {
+      "id": "9",
+      "title": "Nike Downshifter Sneakers",
+      "price": 2399,
+      "oldPrice": 3499,
+      "rating": 4.4,
+      "image": "/images/Singlesheo7   (7).png",
+      "category": "men"
+    },
+    {
+      "id": "10",
+      "title": "Adidas AlphaBoost Shoes",
+      "price": 2899,
+      "oldPrice": 4499,
+      "rating": 4.6,
+      "image": "/images/Singlesheo7   (8).png",
+      "category": "men"
+    },
+    {
+      "id": "11",
+      "title": "Puma Velocity Nitro Sneakers",
+      "price": 2699,
+      "oldPrice": 3999,
+      "rating": 4.5,
+      "image": "/images/Singlesheo7   (9).png",
+      "category": "men"
+    },
+    {
+      "title": "Reebok Zig Dynamica Shoes",
+      "price": 2199,
+      "category": "men",
+      "image": "/images/Singlesheo7   (5).png",
+      "id": "12"
+    },
+    {
+      "id": "13",
+      "title": "Nike Women Air Zoom Sneakers",
+      "price": 2199,
+      "oldPrice": 3299,
+      "rating": 4.4,
+      "image": "/images/womens.png",
+      "category": "women"
+    },
+    {
+      "id": "14",
+      "title": "Adidas Women Lite Racer Shoes",
+      "price": 2099,
+      "oldPrice": 3199,
+      "rating": 4.3,
+      "image": "/images/womenpr1.png",
+      "category": "women"
+    },
+    {
+      "id": "15",
+      "title": "Puma Women Street Style Sneakers",
+      "price": 2299,
+      "oldPrice": 3499,
+      "rating": 4.5,
+      "image": "/images/womenpr2.png",
+      "category": "women"
+    },
+    {
+      "id": "16",
+      "title": "Nike Women Revolution Running Shoes",
+      "price": 2399,
+      "oldPrice": 3699,
+      "rating": 4.6,
+      "image": "/images/womenpr3.png",
+      "category": "women"
+    },
+    {
+      "id": "17",
+      "title": "Adidas Women Cloudfoam Sneakers",
+      "price": 2199,
+      "oldPrice": 3399,
+      "rating": 4.4,
+      "image": "/images/womenpr4.png",
+      "category": "women"
+    },
+    {
+      "id": "18",
+      "title": "Puma Women RS-X Trend Shoes",
+      "price": 2499,
+      "oldPrice": 3899,
+      "rating": 4.7,
+      "image": "/images/womenpr5.png",
+      "category": "women"
+    },
+    {
+      "id": "19",
+      "title": "Nike Women Air Max Casual Sneakers",
+      "price": 2599,
+      "oldPrice": 3999,
+      "rating": 4.6,
+      "image": "/images/womenpr6.png",
+      "category": "women"
+    },
+    {
+      "id": "20",
+      "title": "Adidas Women Ultraboost Sneakers",
+      "price": 2699,
+      "oldPrice": 4199,
+      "rating": 4.7,
+      "image": "/images/womenpr7.png",
+      "category": "women"
+    },
+    {
+      "id": "21",
+      "title": "Puma Women Velocity Nitro Shoes",
+      "price": 2399,
+      "oldPrice": 3599,
+      "rating": 4.5,
+      "image": "/images/womenpr8.png",
+      "category": "women"
+    },
+    {
+      "id": "22",
+      "title": "Dragon Ball Goku Graphic T-Shirt",
+      "price": 899,
+      "oldPrice": 1499,
+      "rating": 4.5,
+      "image": "/images/tshirt (1).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "23",
+      "title": "Anime Street Style Graphic Tee",
+      "price": 849,
+      "oldPrice": 1399,
+      "rating": 4.3,
+      "image": "/images/tshirt (2).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "24",
+      "title": "Tokyo Anime Print T-Shirt",
+      "price": 799,
+      "oldPrice": 1299,
+      "rating": 4.2,
+      "image": "/images/tshirt (3).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "25",
+      "title": "Japanese Anime Black T-Shirt",
+      "price": 899,
+      "oldPrice": 1499,
+      "rating": 4.6,
+      "image": "/images/tshirt (4).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "26",
+      "title": "Jujutsu Kaisen Graphic Tee",
+      "price": 949,
+      "oldPrice": 1599,
+      "rating": 4.5,
+      "image": "/images/tshirt (5).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "27",
+      "title": "Anime Character Print T-Shirt",
+      "price": 799,
+      "oldPrice": 1299,
+      "rating": 4.1,
+      "image": "/images/tshirt (6).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "28",
+      "title": "Street Anime Casual Tee",
+      "price": 849,
+      "oldPrice": 1399,
+      "rating": 4.3,
+      "image": "/images/tshirt (7).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "29",
+      "title": "Gojo Satoru Anime T-Shirt",
+      "price": 899,
+      "oldPrice": 1499,
+      "rating": 4.7,
+      "image": "/images/tshirt (8).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "30",
+      "title": "Anime Hero Graphic T-Shirt",
+      "price": 799,
+      "oldPrice": 1299,
+      "rating": 4.2,
+      "image": "/images/tshirt (9).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "31",
+      "title": "Streetwear Anime Printed Tee",
+      "price": 849,
+      "oldPrice": 1399,
+      "rating": 4.4,
+      "image": "/images/tshirt (10).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "32",
+      "title": "Classic Anime Black T-Shirt",
+      "price": 899,
+      "oldPrice": 1499,
+      "rating": 4.5,
+      "image": "/images/tshirt (11).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "33",
+      "title": "Dragon Ball Z Graphic Tee",
+      "price": 949,
+      "oldPrice": 1599,
+      "rating": 4.6,
+      "image": "/images/tshirt (12).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "34",
+      "title": "Anime Street Casual T-Shirt",
+      "price": 799,
+      "oldPrice": 1299,
+      "rating": 4.2,
+      "image": "/images/tshirt (13).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "35",
+      "title": "Japanese Anime Print Tee",
+      "price": 849,
+      "oldPrice": 1399,
+      "rating": 4.3,
+      "image": "/images/tshirt (14).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "36",
+      "title": "Tokyo Street Anime T-Shirt",
+      "price": 899,
+      "oldPrice": 1499,
+      "rating": 4.4,
+      "image": "/images/tshirt (15).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "37",
+      "title": "Anime Hero Streetwear Tee",
+      "price": 949,
+      "oldPrice": 1599,
+      "rating": 4.6,
+      "image": "/images/tshirt (16).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "39",
+      "title": "Vintage Anime Graphic T-Shirt",
+      "price": 899,
+      "oldPrice": 1499,
+      "rating": 4.5,
+      "image": "/images/tshirt (17).png",
+      "category": "Tshirt"
+    },
+    {
+      "id": "40",
+      "title": "Wild Stone Code Perfume",
+      "price": 699,
+      "oldPrice": 999,
+      "rating": 4.4,
+      "image": "/images/p1.png",
+      "category": "Perfume"
+    },
+    {
+      "id": "41",
+      "title": "Wild Stone Red Eau De Parfum",
+      "price": 749,
+      "oldPrice": 1099,
+      "rating": 4.5,
+      "image": "/images/p2.png",
+      "category": "Perfume"
+    },
+    {
+      "id": "42",
+      "title": "Fogg Scent Intense Perfume",
+      "price": 799,
+      "oldPrice": 1199,
+      "rating": 4.3,
+      "image": "/images/p3.png",
+      "category": "Perfume"
+    },
+    {
+      "id": "43",
+      "title": "Fogg Marco Fragrance Spray",
+      "price": 699,
+      "oldPrice": 999,
+      "rating": 4.2,
+      "image": "/images/p4.png",
+      "category": "Perfume"
+    },
+    {
+      "id": "44",
+      "title": "Azzaro The Most Wanted Perfume",
+      "price": 899,
+      "oldPrice": 1499,
+      "rating": 4.6,
+      "image": "/images/p5.png",
+      "category": "Perfume"
+    },
+    {
+      "id": "45",
+      "title": "Royal Oud Premium Perfume",
+      "price": 849,
+      "oldPrice": 1299,
+      "rating": 4.5,
+      "image": "/images/p6.png",
+      "category": "Perfume"
+    },
+    {
+      "id": "46",
+      "title": "Purple Blossom Luxury Perfume",
+      "price": 799,
+      "oldPrice": 1199,
+      "rating": 4.4,
+      "image": "/images/p7.png",
+      "category": "Perfume"
+    },
+    {
+      "id": "47",
+      "title": "Violet Desire Eau De Parfum",
+      "price": 749,
+      "oldPrice": 1099,
+      "rating": 4.3,
+      "image": "/images/p8.png",
+      "category": "Perfume"
+    },
+    {
+      "id": "48",
+      "title": "Dolce Rose Floral Perfume",
+      "price": 899,
+      "oldPrice": 1399,
+      "rating": 4.6,
+      "image": "/images/p9.png",
+      "category": "Perfume"
+    },
+    {
+      "id": "49",
+      "title": "Luxury Gold Essence Perfume",
+      "price": 949,
+      "oldPrice": 1499,
+      "rating": 4.7,
+      "image": "/images/p10.png",
+      "category": "Perfume"
+    },
+    {
+      "id": "50",
+      "title": "Royal Crown Signature Perfume",
+      "price": 999,
+      "oldPrice": 1599,
+      "rating": 4.6,
+      "image": "/images/p11.png",
+      "category": "Perfume"
+    },
+    {
+      "id": "51",
+      "title": "Elegant Rose Night Perfume",
+      "price": 849,
+      "oldPrice": 1299,
+      "rating": 4.5,
+      "image": "/images/p12.png",
+      "category": "Perfume"
+    },
+    {
+      "id": "52",
+      "title": "Midnight Oud Luxury Fragrance",
+      "price": 899,
+      "oldPrice": 1399,
+      "rating": 4.4,
+      "image": "/images/p13.png",
+      "category": "Perfume"
+    },
+    {
+      "id": "53",
+      "title": "Apple Style Smart Watch",
+      "price": 2499,
+      "oldPrice": 3999,
+      "rating": 4.6,
+      "image": "/images/w1.png",
+      "category": "Watch"
+    },
+    {
+      "id": "54",
+      "title": "Blue Chronograph Sport Watch",
+      "price": 2199,
+      "oldPrice": 3499,
+      "rating": 4.4,
+      "image": "/images/w2.png",
+      "category": "Watch"
+    },
+    {
+      "id": "55",
+      "title": "Round Dial Smart Fitness Watch",
+      "price": 1999,
+      "oldPrice": 2999,
+      "rating": 4.3,
+      "image": "/images/w3.png",
+      "category": "Watch"
+    },
+    {
+      "id": "56",
+      "title": "Luxury Steel Blue Chronograph Watch",
+      "price": 2899,
+      "oldPrice": 4299,
+      "rating": 4.7,
+      "image": "/images/w4.png",
+      "category": "Watch"
+    },
+    {
+      "id": "57",
+      "title": "Red Sport Racing Watch",
+      "price": 2099,
+      "oldPrice": 3199,
+      "rating": 4.4,
+      "image": "/images/w5.png",
+      "category": "Watch"
+    },
+    {
+      "id": "58",
+      "title": "Gold Premium Chronograph Watch",
+      "price": 2699,
+      "oldPrice": 3999,
+      "rating": 4.6,
+      "image": "/images/w6.png",
+      "category": "Watch"
+    },
+    {
+      "id": "59",
+      "title": "Classic Leather Strap Watch",
+      "price": 1999,
+      "oldPrice": 2999,
+      "rating": 4.3,
+      "image": "/images/w7.png",
+      "category": "Watch"
+    },
+    {
+      "id": "60",
+      "title": "Apple Style Wireless Headphones",
+      "price": 1999,
+      "oldPrice": 2999,
+      "rating": 4.5,
+      "image": "/images/h1.png",
+      "category": "headset"
+    },
+    {
+      "id": "61",
+      "title": "Colorful Bluetooth Headphones",
+      "price": 1999,
+      "oldPrice": 2799,
+      "rating": 4.2,
+      "image": "/images/h2.png",
+      "category": "headset"
+    },
+    {
+      "id": "62",
+      "title": "Cute Cat Ear Headphones",
+      "price": 1999,
+      "oldPrice": 2599,
+      "rating": 4.4,
+      "image": "/images/h3.png",
+      "category": "headset"
+    },
+    {
+      "id": "63",
+      "title": "Beats Style Wireless Headphones",
+      "price": 1999,
+      "oldPrice": 2899,
+      "rating": 4.6,
+      "image": "/images/h8.png",
+      "category": "headset"
+    },
+    {
+      "id": "64",
+      "title": "Foldable Stereo Headphones",
+      "price": 1999,
+      "oldPrice": 2499,
+      "rating": 4.1,
+      "image": "/images/h5.png",
+      "category": "headset"
+    },
+    {
+      "id": "65",
+      "title": "Gaming RGB Headset",
+      "price": 1999,
+      "oldPrice": 3199,
+      "rating": 4.7,
+      "image": "/images/h6.png",
+      "category": "headset"
+    },
+    {
+      "id": "66",
+      "title": "Noise Cancelling Headphones",
+      "price": 1999,
+      "oldPrice": 2999,
+      "rating": 4.3,
+      "image": "/images/h11.png",
+      "category": "headset"
+    },
+    {
+      "id": "67",
+      "title": "Premium Wireless Headphones",
+      "price": 1999,
+      "oldPrice": 2899,
+      "rating": 4.5,
+      "image": "/images/h9.png",
+      "category": "headset"
+    },
+    {
+      "id": "68",
+      "title": "Pro Gaming Headset with Mic",
+      "price": 1999,
+      "oldPrice": 3499,
+      "rating": 4.8,
+      "image": "/images/h10.png",
+      "category": "headset"
+    },
+    {
+      "id": "69",
+      "title": "Men Casual Cotton T-Shirt",
+      "price": 1999,
+      "oldPrice": 2599,
+      "rating": 4.3,
+      "image": "/images/Tshirtsp2.jpg",
+      "category": "combo1"
+    },
+    {
+      "id": "70",
+      "title": "Men Printed Round Neck T-Shirt",
+      "price": 1999,
+      "oldPrice": 2499,
+      "rating": 4.5,
+      "image": "/images/Tshirtsp3.jpg",
+      "category": "combo2"
+    },
+    {
+      "id": "71",
+      "title": "Men Stylish Graphic T-Shirt",
+      "price": 1999,
+      "oldPrice": 2799,
+      "rating": 4.2,
+      "image": "/images/Tshirtsp4.jpeg",
+      "category": "combo3"
+    },
+    {
+      "id": "72",
+      "title": "Men Premium Black T-Shirt",
+      "price": 1999,
+      "oldPrice": 2899,
+      "rating": 4.6,
+      "image": "/images/tshirtsp9.jpeg",
+      "category": "combo4"
+    },
+    {
+      "id": "73",
+      "title": "Men Slim Fit Cotton T-Shirt",
+      "price": 1999,
+      "oldPrice": 2599,
+      "rating": 4.4,
+      "image": "/images/Tshirtsp1.jpg",
+      "category": "combo5"
+    },
+    {
+      "id": "74",
+      "title": "Men Trendy Street Style T-Shirt",
+      "price": 1999,
+      "oldPrice": 2999,
+      "rating": 4.7,
+      "image": "/images/Tshirtsp7.jpeg",
+      "category": "combo6"
+    },
+    {
+      "id": "75",
+      "title": "Men Classic Casual T-Shirt",
+      "price": 1999,
+      "oldPrice": 2499,
+      "rating": 4.3,
+      "image": "/images/Tshirtsp8.jpeg",
+      "category": "combo7"
+    },
+    {
+      "id": "76",
+      "title": "Men Modern Fit Printed T-Shirt",
+      "price": 1999,
+      "oldPrice": 2699,
+      "rating": 4.1,
+      "image": "/images/Tshirtsp6.jpeg",
+      "category": "combo8"
+    },
+    {
+      "id": "77",
+      "title": "Men Designer Casual T-Shirt",
+      "price": 1999,
+      "oldPrice": 2799,
+      "rating": 4.5,
+      "image": "/images/Tshirtsp5.jpeg",
+      "category": "combo9"
+    },
+    {
+      "title": "eeee",
+      "price": "2990",
+      "category": "men",
+      "image": "https://res.cloudinary.com/djvziguli/image/upload/v1784024382/xzun0pcvgnf3jwituuda.jpg",
+      "id": "bf55"
+    }
+  ],
+  "cart": [
+    {
+      "id": "123b",
+      "userId": null,
+      "productId": 1,
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "/images/Sheomain2.png",
+      "quantity": 1
+    },
+    {
+      "id": "f911",
+      "userId": null,
+      "productId": 1,
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "/images/Sheomain2.png",
+      "quantity": 1
+    },
+    {
+      "id": "1741",
+      "userId": null,
+      "productId": 1,
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "/images/Sheomain2.png",
+      "quantity": 1
+    },
+    {
+      "id": "044c",
+      "userId": null,
+      "productId": 1,
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "/images/Sheomain2.png",
+      "quantity": 1
+    },
+    {
+      "id": "616d",
+      "userId": null,
+      "productId": "1",
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "/images/Sheomain2.png",
+      "quantity": 1
+    },
+    {
+      "id": "d27c",
+      "userId": null,
+      "productId": "1",
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "/images/Sheomain2.png",
+      "quantity": 1
+    },
+    {
+      "id": "d753",
+      "userId": null,
+      "productId": "1",
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "/images/Sheomain2.png",
+      "quantity": 1
+    },
+    {
+      "id": "3170",
+      "userId": null,
+      "productId": "1",
+      "title": "Men Sneakers",
+      "price": 1999,
+      "image": "/images/Sheomain2.png",
+      "quantity": 1
+    },
+    {
+      "id": "061d",
+      "userId": "427a",
+      "productId": "1",
+      "title": "Nike Ai Max Running Sneakers",
+      "price": 2499,
+      "image": "/images/Sheomain2.png",
+      "quantity": 8
+    },
+    {
+      "id": "decb",
+      "userId": "427a",
+      "productId": "2",
+      "title": "Adidas Street Runner Sneakers",
+      "price": 2299,
+      "image": "/images/Sheomain1.png",
+      "quantity": 5
+    },
+    {
+      "id": "f81f",
+      "userId": "427a",
+      "productId": "2",
+      "title": "Adidas Street Runner Sneakers",
+      "price": 2299,
+      "image": "/images/Sheomain1.png",
+      "quantity": 1
+    },
+    {
+      "id": "dbaa",
+      "userId": "bec1",
+      "productId": "23",
+      "title": "Anime Street Style Graphic Tee",
+      "price": 849,
+      "image": "/images/tshirt (2).png",
+      "quantity": 1
+    },
+    {
+      "id": "7001",
+      "userId": "bec1",
+      "productId": "41",
+      "title": "Wild Stone Red Eau De Parfum",
+      "price": 749,
+      "image": "/images/p2.png",
+      "quantity": 1
+    },
+    {
+      "id": "e33f",
+      "userId": "bec1",
+      "productId": "41",
+      "title": "Wild Stone Red Eau De Parfum",
+      "price": 749,
+      "image": "/images/p2.png",
+      "quantity": 1
+    },
+    {
+      "id": "7477",
+      "userId": "bec1",
+      "productId": "41",
+      "title": "Wild Stone Red Eau De Parfum",
+      "price": 749,
+      "image": "/images/p2.png",
+      "quantity": 1
+    },
+    {
+      "id": "4192",
+      "userId": "bec1",
+      "productId": "41",
+      "title": "Wild Stone Red Eau De Parfum",
+      "price": 749,
+      "image": "/images/p2.png",
+      "quantity": 1
+    },
+    {
+      "id": "86a8",
+      "userId": "bec1",
+      "productId": "41",
+      "title": "Wild Stone Red Eau De Parfum",
+      "price": 749,
+      "image": "/images/p2.png",
+      "quantity": 1
+    },
+    {
+      "id": "d991",
+      "userId": "bec1",
+      "productId": "41",
+      "title": "Wild Stone Red Eau De Parfum",
+      "price": 749,
+      "image": "/images/p2.png",
+      "quantity": 1
+    },
+    {
+      "id": "df97",
+      "userId": "bec1",
+      "productId": "41",
+      "title": "Wild Stone Red Eau De Parfum",
+      "price": 749,
+      "image": "/images/p2.png",
+      "quantity": 1
+    }
+  ],
+  "orders": [
+    {
+      "id": "b4d4",
+      "userId": "427a",
+      "customer": {
+        "name": "sulfi",
+        "phone": "123456780",
+        "address": "kochi",
+        "payment": "COD"
+      },
+      "product": {
+        "id": "22",
+        "title": "Dragon Ball Goku Graphic T-Shirt",
+        "price": 899,
+        "image": "/images/tshirt (1).png",
+        "category": "Tshirt",
+        "quantity": 1
+      },
+      "total": 899,
+      "date": "10/03/2026, 09:35:42",
+      "status": "Placed"
+    },
+    {
+      "id": "8767",
+      "userId": "427a",
+      "customer": {
+        "name": "Sulfikkar Sulfi",
+        "phone": "333333",
+        "address": "kylm",
+        "payment": "COD"
+      },
+      "product": {
+        "id": "41",
+        "title": "Wild Stone Red Eau De Parfum",
+        "price": 749,
+        "image": "/images/p2.png",
+        "category": "Perfume",
+        "quantity": 1
+      },
+      "total": 749,
+      "date": "10/03/2026, 09:36:34",
+      "status": "Placed"
+    },
+    {
+      "id": "f2ac",
+      "userId": "427a",
+      "customer": {
+        "name": "12121222",
+        "phone": "2121212",
+        "address": "2eeee",
+        "payment": "COD"
+      },
+      "product": {
+        "id": "1",
+        "title": "Nike Ai Max Running Sneakers",
+        "price": 2499,
+        "image": "/images/Sheomain2.png",
+        "category": "men",
+        "quantity": 1
+      },
+      "total": 2499,
+      "date": "10/03/2026, 10:30:20",
+      "status": "Placed"
+    },
+    {
+      "id": "056c",
+      "userId": "427a",
+      "customer": {
+        "name": "eweweew",
+        "phone": "ewewewe",
+        "address": "eeeeee",
+        "payment": "COD"
+      },
+      "product": {
+        "id": "72",
+        "title": "Men Premium Black T-Shirt",
+        "price": 1999,
+        "image": "/images/tshirtsp9.jpeg",
+        "category": "combo4",
+        "quantity": 1
+      },
+      "total": 1999,
+      "date": "10/03/2026, 10:30:59",
+      "status": "Placed"
+    },
+    {
+      "id": "c42e",
+      "userId": "4b4f",
+      "customer": {
+        "name": "Sulfikkar Sulfi",
+        "phone": "ssss",
+        "address": "ssss",
+        "payment": "COD"
+      },
+      "product": {
+        "id": "35",
+        "title": "Japanese Anime Print Tee",
+        "price": 849,
+        "image": "/images/tshirt (14).png",
+        "category": "Tshirt",
+        "quantity": 1
+      },
+      "total": 849,
+      "date": "14/03/2026, 12:27:30",
+      "status": "Placed"
+    },
+    {
+      "id": "c9ad",
+      "userId": "4b4f",
+      "customer": {
+        "name": "Sulfikkar Sulfi",
+        "phone": "wwwqwqw",
+        "address": "wwqwqw",
+        "payment": "COD"
+      },
+      "product": {
+        "id": "41",
+        "title": "Wild Stone Red Eau De Parfum",
+        "price": 749,
+        "image": "/images/p2.png",
+        "category": "Perfume",
+        "quantity": 1
+      },
+      "total": 749,
+      "date": "24/03/2026, 17:24:21",
+      "status": "Placed"
+    },
+    {
+      "id": "b619",
+      "userId": "4b4f",
+      "customer": {
+        "name": "sulfi",
+        "phone": "8943382730",
+        "address": "kylm",
+        "payment": "UPI"
+      },
+      "product": {
+        "id": "12",
+        "title": "Reebok Zig Dynamica Shoes",
+        "price": 2199,
+        "image": "/images/Singlesheo7  (10).png",
+        "category": "men",
+        "quantity": 1
+      },
+      "total": 2199,
+      "date": "6/30/2026, 12:06:17 PM",
+      "status": "Placed"
+    },
+    {
+      "id": "8bd3",
+      "userId": "4b4f",
+      "customer": {
+        "name": "Sulfikkar Sulfi",
+        "phone": "eeee",
+        "address": "srdf",
+        "payment": "UPI"
+      },
+      "product": {
+        "id": "53",
+        "title": "Apple Style Smart Watch",
+        "price": 2499,
+        "image": "/images/w1.png",
+        "category": "Watch",
+        "quantity": 1
+      },
+      "total": 2499,
+      "date": "04/07/2026, 15:41:37",
+      "status": "Placed"
+    },
+    {
+      "id": "b643",
+      "userId": "4b4f",
+      "customer": {
+        "name": "ededed",
+        "phone": "ss",
+        "address": "eeeeeee",
+        "payment": "UPI"
+      },
+      "product": {
+        "id": "2",
+        "title": "Adidas Street Runner Sneakers",
+        "image": "/images/Sheomain1.png",
+        "price": 2299,
+        "category": "men",
+        "quantity": 1
+      },
+      "total": 2299,
+      "status": "Placed",
+      "date": "04/07/2026, 16:14:09"
+    },
+    {
+      "id": "0c17",
+      "userId": "4b4f",
+      "customer": {
+        "name": "t5t5tt5",
+        "phone": "tttt",
+        "address": "tttt",
+        "payment": "UPI"
+      },
+      "product": {
+        "id": "42",
+        "title": "Fogg Scent Intense Perfume",
+        "image": "/images/p3.png",
+        "price": 799,
+        "category": "Perfume",
+        "quantity": 1
+      },
+      "total": 799,
+      "status": "Placed",
+      "date": "04/07/2026, 16:18:44"
+    },
+    {
+      "id": "0b8b",
+      "userId": "4b4f",
+      "customer": {
+        "name": "ewhww",
+        "phone": "swsws",
+        "address": "swswswsws",
+        "payment": "UPI"
+      },
+      "product": {
+        "id": "13",
+        "title": "Nike Women Air Zoom Sneakers",
+        "image": "/images/womens.png",
+        "price": 2199,
+        "category": "women",
+        "quantity": 1
+      },
+      "total": 2199,
+      "status": "Placed",
+      "date": "7/10/2026, 3:13:51 PM"
+    },
+    {
+      "id": "a8d3",
+      "userId": "ce05",
+      "customer": {
+        "name": "Sulfikkar Sulfi",
+        "phone": "eeee",
+        "address": "aaaaa",
+        "payment": "UPI"
+      },
+      "product": {
+        "id": "53",
+        "title": "Apple Style Smart Watch",
+        "image": "/images/w1.png",
+        "price": 2499,
+        "category": "Watch",
+        "quantity": 1
+      },
+      "total": 2499,
+      "status": "Placed",
+      "date": "11/07/2026, 16:09:48"
+    },
+    {
+      "id": "409c",
+      "userId": "4b4f",
+      "customer": {
+        "name": "Sulfikkar Sulfi",
+        "phone": "eeee",
+        "address": "ggg",
+        "payment": "UPI"
+      },
+      "product": {
+        "id": "13",
+        "title": "Nike Women Air Zoom Sneakers",
+        "image": "/images/womens.png",
+        "price": 2199,
+        "category": "women",
+        "quantity": 1
+      },
+      "total": 2199,
+      "status": "Placed",
+      "date": "13/07/2026, 10:24:02"
+    },
+    {
+      "id": "e26d",
+      "userId": "4b4f",
+      "customer": {
+        "name": "Sulfikkar Sulfi",
+        "phone": "ssss",
+        "address": "asdfghjkl;'",
+        "payment": "COD"
+      },
+      "product": {
+        "id": "35",
+        "title": "Japanese Anime Print Tee",
+        "image": "/images/tshirt (14).png",
+        "price": 849,
+        "category": "Tshirt",
+        "quantity": 1
+      },
+      "total": 849,
+      "status": "Placed",
+      "date": "13/07/2026, 12:32:14"
+    },
+    {
+      "id": "ce2c",
+      "userId": "4b4f",
+      "customer": {
+        "name": "Sulfikkar Sulfi",
+        "phone": "9048671615",
+        "address": "wwwwwwwww",
+        "payment": "UPI"
+      },
+      "product": {
+        "id": "47",
+        "title": "Violet Desire Eau De Parfum",
+        "image": "/images/p8.png",
+        "price": 749,
+        "category": "Perfume",
+        "quantity": 1
+      },
+      "total": 749,
+      "status": "Placed",
+      "date": "13/07/2026, 12:37:56"
+    },
+    {
+      "id": "aad6",
+      "userId": "4b4f",
+      "customer": {
+        "name": "Sulfikkar Sulfi",
+        "phone": "9999999999",
+        "address": "wwwwwwwww",
+        "payment": "UPI"
+      },
+      "product": {
+        "id": "1",
+        "title": "Nike Ai Max Running Sneakers",
+        "image": "/images/Sheomain2.png",
+        "price": 2499,
+        "category": "men",
+        "quantity": 1
+      },
+      "total": 2499,
+      "status": "Placed",
+      "date": "14/07/2026, 09:46:49"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

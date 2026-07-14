@@ -1,0 +1,140 @@
+.blocked-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#0d1117;
+    padding:20px;
+}
+
+.blocked-card{
+    width:100%;
+    max-width:500px;
+    background:#161b22;
+    padding:45px;
+    border-radius:25px;
+    text-align:center;
+    border:1px solid #30363d;
+    box-shadow:0 20px 60px rgba(0,0,0,.6);
+    animation:popup .5s ease;
+}
+
+.blocked-icon{
+    font-size:90px;
+    animation:shake 1s infinite;
+}
+
+.blocked-card h1{
+    color:#ff4d4f;
+    margin:20px 0 10px;
+    font-size:38px;
+}
+
+.blocked-card h3{
+    color:#ffffff;
+    margin-bottom:20px;
+}
+
+.blocked-card p{
+    color:#bdbdbd;
+    line-height:1.7;
+}
+
+.blocked-message{
+    margin:30px 0;
+    background:#20252d;
+    padding:20px;
+    border-radius:15px;
+}
+
+.blocked-message p{
+    color:#ff6961;
+    margin:10px 0;
+    font-weight:bold;
+}
+
+.blocked-card button{
+    margin-top:20px;
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(135deg,#00d4d8,#18f3da);
+    color:#000;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.blocked-card button:hover{
+    transform:translateY(-4px);
+    box-shadow:0 0 25px rgba(0,212,216,.5);
+}
+
+@keyframes popup{
+    from{
+        opacity:0;
+        transform:scale(.8);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+@keyframes shake{
+    0%,100%{
+        transform:rotate(0deg);
+    }
+    25%{
+        transform:rotate(-10deg);
+    }
+    75%{
+        transform:rotate(10deg);
+    }
+}
+
+@media(max-width:768px){
+
+.blocked-card{
+    padding:30px 20px;
+}
+
+.blocked-icon{
+    font-size:70px;
+}
+
+.blocked-card h1{
+    font-size:30px;
+}
+
+.blocked-card h3{
+    font-size:20px;
+}
+
+}
+
+@media(max-width:480px){
+
+.blocked-card{
+    padding:25px 15px;
+}
+
+.blocked-icon{
+    font-size:60px;
+}
+
+.blocked-card h1{
+    font-size:25px;
+}
+
+.blocked-card h3{
+    font-size:18px;
+}
+
+.blocked-card button{
+    font-size:16px;
+}
+
+}

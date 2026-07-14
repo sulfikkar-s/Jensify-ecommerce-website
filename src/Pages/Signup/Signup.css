@@ -1,0 +1,84 @@
+.contain{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#a77474;
+}
+
+.Forms form{
+    width:320px;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    display:flex;
+    flex-direction:column;
+}
+
+.Forms h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.Forms input{
+    padding:10px;
+    margin-bottom:12px;
+    border:1px solid gray;
+    border-radius:5px;
+    font-size:16px;
+}
+
+.Forms input:focus{
+    outline:none;
+    border:1px solid rgb(121,224,48);
+}
+
+.Forms button{
+    padding:10px;
+    background:rgb(252,213,213);
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.Forms button:hover{
+    background:rgb(230,190,190);
+}
+
+.Forms p{
+    text-align:center;
+    margin-top:15px;
+}
+
+.Formsspan{
+    color:rgb(230,136,136);
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.Forms span:hover{
+    text-decoration:underline;
+}
+
+@media(max-width:500px){
+
+.contain{
+    padding:20px;
+}
+
+.Forms form{
+    width:100%;
+    padding:20px;
+}
+
+.Formsh1{
+    font-size:28px;
+}
+
+.Forms input,
+.Forms button{
+    font-size:14px;
+}
+
+}

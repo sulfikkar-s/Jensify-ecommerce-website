@@ -1,0 +1,151 @@
+.Sheo-page{
+    min-height:100vh;
+    background:#0d1117;
+    padding:40px 20px;
+}
+
+.Sheo-page h2{
+    text-align:center;
+    color:#fff;
+    font-size:35px;
+    margin-bottom:40px;
+}
+.page-title{
+    align-items: center;
+    
+}
+
+.product-container{
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    justify-items:center;
+}
+
+.sheo-pro{
+    width:100%;
+    max-width:250px;
+    background:#181818;
+    border:1px solid #2b2b2b;
+    border-radius:18px;
+    padding:20px;
+    text-align:center;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+.sheo-pro:hover{
+    transform:translateY(-8px);
+    border-color:#00d4d8;
+    box-shadow:0 12px 25px rgba(0,212,216,.25);
+}
+
+.sheo-pro img{
+    width:100%;
+    height:180px;
+    object-fit:contain;
+    transition:.3s;
+}
+
+.sheo-pro:hover img{
+    transform:scale(1.08);
+}
+
+.sheo-pro h2{
+    color:#fff;
+    font-size:20px;
+    margin:15px 0 10px;
+}
+
+.price{
+    color:#00d4d8;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.category{
+    color:#bdbdbd;
+    margin-top:8px;
+    font-size:14px;
+}
+
+.success{
+    margin-top:12px;
+    color:#00ff80;
+    font-weight:bold;
+}
+
+@media(max-width:1024px){
+
+.product-container{
+    grid-template-columns:repeat(3,1fr);
+}
+
+}
+
+@media(max-width:768px){
+
+.Sheo-page{
+    padding:30px 15px;
+}
+
+.Sheo-page h2{
+    font-size:28px;
+}
+
+.product-container{
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.sheo-pro{
+    max-width:220px;
+}
+
+.sheo-pro img{
+    height:150px;
+}
+
+.sheo-pro h2{
+    font-size:18px;
+}
+
+}
+
+@media(max-width:480px){
+
+.Sheo-page{
+    padding:20px 10px;
+}
+
+.Sheo-page h2{
+    font-size:24px;
+}
+
+.product-container{
+    grid-template-columns:1fr;
+    justify-items:center;
+}
+
+.sheo-pro{
+    width:100%;
+    max-width:300px;
+}
+
+.sheo-pro img{
+    height:140px;
+}
+
+.sheo-pro h2{
+    font-size:17px;
+}
+
+.price{
+    font-size:20px;
+}
+
+}
